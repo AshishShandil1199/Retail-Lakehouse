@@ -1,0 +1,16 @@
+# Core pipeline (medallion: bronze -> silver -> gold on Delta Lake)
+pyspark==4.1.1
+delta-spark==4.3.1
+
+# Serving layer / API
+duckdb==1.5.5
+fastapi==0.141.1
+uvicorn==0.52.1
+pydantic==2.13.4
+# Notebooks (Jupyter kernel + %run of .ipynb)
+ipykernel>=7.0.0
+nbformat>=5.10.0
+
+# Testing
+pytest==9.1.1
+httpx==0.28.1

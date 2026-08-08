@@ -1,0 +1,28 @@
+# Lakehouse data (generated Delta tables)
+lakehouse/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.venv-*/
+venv/
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Packaging / build artifacts
+Retail_Lakehouse_Deliverable/
+*.zip
+
+# Assignment brief (not for redistribution)
+documents/*.pdf

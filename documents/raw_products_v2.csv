@@ -1,0 +1,34 @@
+product_id,product_name,category,brand
+P0001,Product 1,Electronics,Globex
+P0002,Product 2,Electronics,Initech
+P0003,Product 3,Electronics,Acme
+P0004,Product 4,Sports & Outdoors,Globex
+P0005,Product 5,Home & Garden,Initech
+P0006,Product 6,Electronics,Acme
+P0007,Product 7,Apparel,Initech
+P0008,Product 8,Apparel,Umbrella
+P0009,Product 9,Apparel,Initech
+P0010,Product 10,Books,Umbrella
+P0011,Product 11,Sports & Outdoors,Initech
+P0012,Product 12,Apparel,Soylent
+P0013,Product 13,Sports & Outdoors,Initech
+P0014,Product 14,Apparel,Globex
+P0015,Product 15,Home & Garden,Globex
+P0016,Product 16,Sports & Outdoors,Umbrella
+P0017,Product 17,Apparel,Globex
+P0018,Product 18,Electronics,Acme
+P0019,Product 19,Sports & Outdoors,Soylent
+P0020,Product 20,Books,Soylent
+P0021,Product 21,Electronics,Acme
+P0022,Product 22,Electronics,Umbrella
+P0023,Product 23,Books,Acme
+P0024,Product 24,Electronics,Acme
+P0025,Product 25,Electronics,Soylent
+P0026,Product 26,Apparel,Initech
+P0027,Product 27,Apparel,Soylent
+P0028,Product 28,Sports & Outdoors,Soylent
+P0029,Product 29,Sports & Outdoors,Globex
+P0030,Product 30,Sports & Outdoors,Acme
+P0031,Product 31,Home,Acme
+P0032,Product 32,Books,Globex
+P0033,Product 33,Home & Garden,Soylent
